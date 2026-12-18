@@ -8,39 +8,44 @@ const L = (n,p,d)=>({n,p,d});
 const MENU = {
 food:[
  {id:'cold',t:['Entrantes fríos','Cold starters'],items:[
+  I('ensalada-de-arroz-nayam',10.9,['Ensalada de Arroz','Rice Salad'],['Arroz, verduras frescas, rúcula, tomate cherry y pepino.','Rice, fresh vegetables, rocket, cherry tomatoes and cucumber.']),
   I('ensalada-burrata-nayam',12.5,['Ensalada de Burrata','Burrata Salad'],['Mezclum, tomates cherry, burrata cremosa y pesto verde.','Mixed greens, cherry tomatoes, creamy burrata and green pesto.']),
   I('ensalada-cesar-nayam',13,['Ensalada César','Caesar Salad'],['Mezclum, cherry, crutones, pollo crujiente, parmesano y salsa César.','Mixed greens, cherry tomatoes, croutons, crispy chicken, parmesan and Caesar dressing.']),
-  I('ensalada-de-salmon-nayam',14,['Ensalada de Salmón','Salmon Salad'],['Salmón ahumado con mango, manzana Granny Smith y aguacate, vinagreta trufada de limón.','Smoked salmon with mango, Granny Smith apple and avocado, truffled lemon vinaigrette.']),
   I('ensalada-de-gambas-nayam-real',15,['Ensalada de Gambas','Prawn Salad'],['Tartar de aguacate con mango y pepino, gambas, encurtidos y salsa del chef.','Avocado tartare with mango and cucumber, topped with prawns, pickles and chef sauce.'])]},
  {id:'hot',t:['Entrantes calientes','Hot starters'],items:[
   I('alitas-de-pollo-buffalo-nayam',11,['Alitas de Pollo Buffalo','Buffalo Chicken Wings'],['Bañadas en nuestra salsa Buffalo casera.','Coated in our homemade Buffalo sauce.']),
   I('gambas-dynamite-nayam',11,['Gambas Dynamite','Gambas Dynamite'],['Rebozadas en panko con salsa Dynamite.','Panko-breaded with Dynamite sauce.']),
   I('chicken-dynamite-nayam',11,['Chicken Dynamite','Chicken Dynamite'],['Taquitos de pollo al estilo coreano con salsa Dynamite.','Korean-style breaded chicken bites with Dynamite sauce.']),
-  I('gambas-diabolo-nayam',13,['Gambas Diabolo','Gambas Diabolo'],['Salteadas en salsa Diabolo casera con un toque picante.','Sautéed in our homemade Diabolo sauce with a spicy kick.'])]},
+  I('gambas-diabolo-nayam',13,['Gambas Diabolo','Gambas Diabolo'],['Salteadas en salsa Diabolo casera con un toque picante.','Sautéed in our homemade Diabolo sauce with a spicy kick.']),
+  I('calamares-nayam',12.9,['Calamares a la Romana','Fried Calamari'],['Anillas de calamar rebozadas y crujientes, con limón y alioli.','Crispy battered squid rings with lemon and aioli.'])]},
  {id:'burgers',t:['Burgers','Burgers'],items:[
+  I('hamburguesa-del-mar-nayam',13.9,['Hamburguesa del Mar','Seafood Burger'],['Rebozado crujiente del mar en pan brioche, servida con patatas.','Crispy seafood patty in a brioche bun, served with fries.']),
   I('hamburguesa-nayam-barcelona',14,['La Clásica','The Classic'],['Carne Angus, cebolla caramelizada, cheddar y salsa burger casera. Con patatas Tijuana.','Angus beef, caramelised onion, cheddar and homemade burger sauce. With Tijuana fries.']),
   I('burger-pollo-crujiente-real',15,['Pollo Crujiente','Crispy Chicken'],['Pollo marinado y crujiente, cheddar y salsa cremosa. Con patatas Tijuana.','Marinated crispy chicken, cheddar and creamy sauce. With Tijuana fries.']),
   I('doble-smash-nayam',16,['La Doble Smash','The Double Smash'],['Doble Angus, doble cheddar y salsa burger casera. Con patatas Tijuana.','Double Angus, double cheddar and homemade burger sauce. With Tijuana fries.'])]},
  {id:'pasta',t:['Pasta','Pasta'],items:[
   I('pasta-penne-arrabbiata-nayam',13,['Penne Arrabbiata','Penne Arrabbiata'],['Salsa de tomate con un toque picante.','Tomato sauce with a spicy kick.']),
   I('espaguetis-bolonesa-nayam',14,['Espaguetis a la Boloñesa','Spaghetti Bolognese'],['Carne de vacuno y salsa de tomate casera.','Beef and homemade tomato sauce.']),
+  I('lasana-nayam',14.9,['Lasaña','Lasagne'],['Lasaña al horno con salsa boloñesa y queso gratinado.','Baked lasagne with bolognese sauce and melted cheese.']),
+  I('pasta-tinta-calamar-nayam',15,['Pasta de Tinta de Calamar','Squid Ink Pasta'],['Pasta negra con tinta de calamar y marisco salteado.','Black squid-ink pasta with sautéed seafood.']),
   I('tagliatelle-alfredo-nayam',16,['Tagliatelle Alfredo','Tagliatelle Alfredo'],['Pollo, champiñones y salsa cremosa Alfredo.','Chicken, mushrooms and creamy Alfredo sauce.']),
-  I('tagliatelle-al-salmon-nayam',17,['Tagliatelle al Salmón','Salmon Tagliatelle'],['Dados de salmón salteados y salsa cremosa del chef.','Sautéed salmon cubes and chef creamy sauce.']),
   I('pasta-diabolo-nayam',17,['Pasta Diabolo','Pasta Diabolo'],['Gambas salteadas en salsa cremosa con un toque de tomate.','Sautéed prawns in a creamy sauce with a touch of tomato.'])]},
  {id:'mains',t:['Platos principales','Main courses'],items:[
+  I('pinchos-de-pollo-nayam',15,['Pinchos de Pollo','Chicken Skewers'],['Brochetas de pollo marinado a la parrilla con pimientos.','Grilled marinated chicken skewers with peppers.']),
   I('suprema-de-pollo-nayam',17,['Suprema de Pollo Asado','Roast Chicken Supreme'],['Con puré de patatas y verduras salteadas.','Served with mashed potato and sautéed vegetables.']),
-  I('salmon-tierno-nayam',19,['Salmón Tierno','Tender Salmon'],['Salsa cremosa a las tres pimientas y verduras salteadas.','Creamy three-pepper sauce and sautéed vegetables.']),
   I('entrecot-de-ternera-nayam',23,['Entrecot de Ternera','Beef Entrecôte'],['Puré de patatas, crema de calabaza y verduras salteadas.','Mashed potato, pumpkin cream and sautéed vegetables.']),
   I('solomillo-de-ternera-nayam',24,['Solomillo de Ternera','Beef Sirloin'],['Salsa de champiñones, puré de patatas y verduritas salteadas.','Mushroom sauce, mashed potato and sautéed vegetables.']),
+  I('pata-de-cordero-nayam',25,['Pata de Cordero','Lamb Leg'],['Pata de cordero cocinada a fuego lento con puré y espárragos.','Slow-cooked lamb leg with mashed potato and asparagus.']),
   I('costillas-bbq-black-angus-nayam',27,['Costillas Black Angus','Black Angus Ribs'],['Salsa BBQ casera (opción picante) y patatas Tijuana.','Homemade BBQ sauce (spicy option) with Tijuana fries.'])],
-  extra:{t:['Complementos','Sides'],list:[L(['Patatas Fritas','Fries'],3),L(['Arroz Basmati','Basmati Rice'],3.5),L(['Verduras Salteadas','Sautéed Vegetables'],3.5)]}},
+  extra:{t:['Complementos','Sides'],list:[L(['Patatas Fritas','Fries'],3),L(['Arroz Basmati','Basmati Rice'],3.5),L(['Verduras Salteadas','Sautéed Vegetables'],3.5),L(['Patatas Trufadas','Truffle Fries'],6)]}},
  {id:'pizzas',t:['Pizzas','Pizzas'],items:[
   I('pizza-margarita-nayam',13,['Margarita','Margherita'],['Tomate, mozzarella y albahaca.','Tomato, mozzarella and basil.']),
   I('pizza-cuatro-quesos-nayam',14,['Cuatro Quesos','Four Cheeses'],['Mezcla de quesos fundidos.','A blend of melted cheeses.']),
   I('pizza-atun-cebolla-nayam',15,['Atún y Cebolla','Tuna & Onion'],['Atún, cebolla y aceitunas negras.','Tuna, onion and black olives.']),
   I('pizza-bolonesa-nayam',15,['Boloñesa','Bolognese'],['Carne y salsa de tomate casera.','Beef and homemade tomato sauce.']),
   I('pizza-pollo-bbq-nayam',16,['Pollo BBQ','BBQ Chicken'],['Pollo y salsa barbacoa.','Chicken and barbecue sauce.']),
-  I('pizza-del-mar-nayam',16,['Del Mar','Seafood'],['Selección de mariscos.','A seafood selection.'])]},
+  I('pizza-del-mar-nayam',16,['Del Mar','Seafood'],['Selección de mariscos.','A seafood selection.']),
+  I('pizza-burrata-nayam',16,['Pizza Burrata','Burrata Pizza'],['Tomate, mozzarella, burrata cremosa y rúcula.','Tomato, mozzarella, creamy burrata and rocket.'])]},
  {id:'sweet',t:['Crepes y pancakes','Crepes & pancakes'],items:[
   I('crepes-nayam',6.5,['Crepes','Crepes'],['A elegir: Chocolate, Fresa, Lotus o Pistacho.','Choose: Chocolate, Strawberry, Lotus or Pistachio.']),
   I('pancakes-nayam',6,['Pancakes','Pancakes'],['A elegir: Chocolate, Fresa, Lotus o Pistacho.','Choose: Chocolate, Strawberry, Lotus or Pistachio.'])]},
@@ -80,14 +85,14 @@ breakfast:[
 const STRIP = [
   ['desayuno-marroqui',['Desayuno marroquí','Moroccan breakfast'],'breakfast','sets',1],
   ['desayuno-especial',['Desayuno especial para dos','Special breakfast for two'],'breakfast','sets',5],
-  ['ensalada-de-salmon-nayam',['Ensalada de Salmón','Salmon Salad'],'food','cold',2],
-  ['hamburguesa-nayam-barcelona',['La Clásica','The Classic'],'food','burgers',0],
+  ['ensalada-de-arroz-nayam',['Ensalada de Arroz','Rice Salad'],'food','cold',0],
+  ['hamburguesa-nayam-barcelona',['La Clásica','The Classic'],'food','burgers',1],
   ['pasta-penne-arrabbiata-nayam',['Penne Arrabbiata','Penne Arrabbiata'],'food','pasta',0],
   ['gambas-dynamite-nayam',['Gambas Dynamite','Gambas Dynamite'],'food','hot',1],
   ['pizza-atun-cebolla-nayam',['Pizza Atún y Cebolla','Tuna & Onion Pizza'],'food','pizzas',2],
   ['chicken-dynamite-nayam',['Chicken Dynamite','Chicken Dynamite'],'food','hot',2],
   ['solomillo-de-ternera-nayam',['Solomillo de Ternera','Beef Sirloin'],'food','mains',3],
-  ['costillas-bbq-black-angus-nayam',['Costillas Black Angus','Black Angus Ribs'],'food','mains',4],
+  ['costillas-bbq-black-angus-nayam',['Costillas Black Angus','Black Angus Ribs'],'food','mains',5],
   ['crepes-nayam',['Crepes','Crepes'],'food','sweet',0],
   ['cheesecake-ferrero',['Cheesecake Roche','Roche Cheesecake'],'food','desserts',1]];
 
