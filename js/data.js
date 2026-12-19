@@ -53,11 +53,13 @@ food:[
  {id:'desserts',t:['Postres','Desserts'],items:[
   I('cheesecake-clasica',5.5,['Cheesecake Clásica','Classic Cheesecake'],['Tarta de queso cremosa al horno.','Creamy baked cheesecake.']),
   I('cheesecake-ferrero',5.5,['Cheesecake Roche','Roche Cheesecake'],['Cheesecake de chocolate y avellana estilo Ferrero.','Chocolate & hazelnut cheesecake, Ferrero style.']),
-  I('cheesecake-pistacho',5.5,['Cheesecake Pistacho','Pistachio Cheesecake'],['Cheesecake cremoso de pistacho.','Creamy pistachio cheesecake.'])]},
- {id:'shakes',t:['Batidos','Milkshakes'],items:[
-  I('batido-mango',5,['Batido de Mango','Mango'],['',''] ),I('batido-multifrutas',5,['Batido Multifrutas','Mixed Fruits'],['','']),
-  I('batido-pina',5,['Batido de Piña','Pineapple'],['','']),I('batido-platano',5,['Batido de Plátano','Banana'],['','']),
-  I('batido-fresa',5,['Batido de Fresa','Strawberry'],['','']),I('batido-frutos-bosque',5,['Batido de Frutos del Bosque','Forest Berries'],['',''])]},
+  I('cheesecake-pistacho',5.5,['Cheesecake Pistacho','Pistachio Cheesecake'],['Cheesecake cremoso de pistacho.','Creamy pistachio cheesecake.']),
+  I('batido-mango',5,['Batido de Mango','Mango Milkshake'],['','']),
+  I('batido-multifrutas',5,['Batido Multifrutas','Mixed Fruits Milkshake'],['','']),
+  I('batido-pina',5,['Batido de Piña','Pineapple Milkshake'],['','']),
+  I('batido-platano',5,['Batido de Plátano','Banana Milkshake'],['','']),
+  I('batido-fresa',5,['Batido de Fresa','Strawberry Milkshake'],['','']),
+  I('batido-frutos-bosque',5,['Batido de Frutos del Bosque','Forest Berries Milkshake'],['',''])]},
  {id:'drinks',t:['Café y bebidas','Coffee & drinks'],list:[
   L(['Café Solo','Espresso'],1.8),L(['Cortado','Cortado'],2),L(['Café con Leche','White Coffee'],2.3),L(['Americano','Americano'],2.3),L(['Capuchino','Cappuccino'],2.6),
   L(['Agua','Water'],2.2),L(['Refrescos','Soft Drinks'],2.5),L(['Zumos','Juices'],2.8),L(['Hawaii','Hawaii'],3),L(['Poms','Poms'],3)]}
