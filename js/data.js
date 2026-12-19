@@ -17,7 +17,8 @@ food:[
   I('gambas-dynamite-nayam',11,['Gambas Dynamite','Gambas Dynamite'],['Rebozadas en panko con salsa Dynamite.','Panko-breaded with Dynamite sauce.']),
   I('chicken-dynamite-nayam',11,['Chicken Dynamite','Chicken Dynamite'],['Taquitos de pollo al estilo coreano con salsa Dynamite.','Korean-style breaded chicken bites with Dynamite sauce.']),
   I('gambas-diabolo-nayam',13,['Gambas Diabolo','Gambas Diabolo'],['Salteadas en salsa Diabolo casera con un toque picante.','Sautéed in our homemade Diabolo sauce with a spicy kick.']),
-  I('calamares-nayam',12.9,['Calamares a la Romana','Fried Calamari'],['Anillas de calamar rebozadas y crujientes, con limón y alioli.','Crispy battered squid rings with lemon and aioli.'])]},
+  I('calamares-nayam',12.9,['Calamares a la Romana','Fried Calamari'],['Anillas de calamar rebozadas y crujientes, con limón y alioli.','Crispy battered squid rings with lemon and aioli.']),
+  I('croquetas-nayam',12,['Croquetas','Croquettes'],['Doradas y crujientes, servidas con salsa cremosa y un toque de especias.','Golden and crispy, served with a creamy sauce and a touch of spice.'])]},
  {id:'burgers',t:['Burgers','Burgers'],items:[
   I('hamburguesa-del-mar-nayam',13.9,['Hamburguesa del Mar','Seafood Burger'],['Rebozado crujiente del mar en pan brioche, servida con patatas.','Crispy seafood patty in a brioche bun, served with fries.']),
   I('hamburguesa-nayam-barcelona',14,['La Clásica','The Classic'],['Carne Angus, cebolla caramelizada, cheddar y salsa burger casera. Con patatas Tijuana.','Angus beef, caramelised onion, cheddar and homemade burger sauce. With Tijuana fries.']),
